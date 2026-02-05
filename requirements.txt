@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+torch
+torchaudio
+librosa
+numpy
+requests
+soundfile
+python-multipart
